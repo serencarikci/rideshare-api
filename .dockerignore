@@ -1,0 +1,12 @@
+**/.git
+**/.vs
+**/bin
+**/obj
+**/TestResults
+**/.idea
+**/.vscode
+**/tests
+**/*.md
+**/.env
+**/AdessoRideShare*
+**/tools
